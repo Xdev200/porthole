@@ -36,6 +36,11 @@ targets:
         NSLocalNetworkUsageDescription: Porthole finds Android devices with Wireless debugging on your network.
     entitlements:
       path: App/Porthole.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+        com.apple.security.device.camera: true
+        com.apple.security.device.audio-input: true
+        com.apple.security.network.client: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.xdev200.porthole

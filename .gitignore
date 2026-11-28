@@ -11,3 +11,5 @@ build/
 # Downloaded binaries — fetch them with the scripts, do not commit them
 Resources/scrcpy-server-*
 Resources/platform-tools/
+build-derived/
+App/Info.plist
