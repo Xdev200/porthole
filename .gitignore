@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+
+# Downloaded binaries — fetch them with the scripts, do not commit them
+Resources/scrcpy-server-*
+Resources/platform-tools/

@@ -1,0 +1,51 @@
+name: Porthole
+options:
+  bundleIdPrefix: com.xdev200
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  MirrorKit:
+    path: Packages/MirrorKit
+targets:
+  Porthole:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+      - path: Resources
+        buildPhase: resources
+    dependencies:
+      - package: MirrorKit
+        product: MirrorCore
+      - package: MirrorKit
+        product: MirrorApple
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Porthole
+        LSMinimumSystemVersion: "13.0"
+        LSApplicationCategoryType: public.app-category.utilities
+        NSCameraUsageDescription: Porthole reads your iPhone or iPad screen over USB, which macOS treats as a camera.
+        NSMicrophoneUsageDescription: Porthole plays your iPhone or iPad audio on this Mac.
+        NSLocalNetworkUsageDescription: Porthole finds Android devices with Wireless debugging on your network.
+    entitlements:
+      path: App/Porthole.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.xdev200.porthole
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+schemes:
+  Porthole:
+    build:
+      targets:
+        Porthole: all
+    run:
+      config: Debug

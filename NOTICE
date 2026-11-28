@@ -1,0 +1,9 @@
+Porthole
+Copyright 2026 Madhusudan Das
+
+This product includes software from the scrcpy project
+(https://github.com/Genymobile/scrcpy), developed by Genymobile and contributors,
+licensed under the Apache License, Version 2.0.
+
+The scrcpy server JAR that Porthole downloads and bundles is redistributed
+under that same license. See LICENSE for the full Apache License, Version 2.0.
